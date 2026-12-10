@@ -124,25 +124,31 @@
   <!-- ABOUT / BUSINESS CASE -->
   <section id="about" class="page">
     <h2>About Us</h2>
-    <p class="lead">EDIT: One or two sentences about who you are and what Zagni Sphere does for brands.</p>
+    <p class="lead">ZAGNI Sphere is a B2B Social Intelligence &amp; Influencer Analytics SaaS platform developed by Group 2 (3DSA1, University of Santo Tomas – College of Science). It bridges the gap between raw social media interactions and executive-level marketing decisions by aggregating cross-platform data across TikTok, Instagram, Facebook, and Twitter/X.</p>
     <div class="grid">
       <div class="card"><h3>Sponsor and audience</h3>
-        <p>EDIT: e.g. Marketing Manager of a consumer brand, who decides which creators to partner with and where to spend ad budget.</p></div>
+        <p><strong>Primary Audience:</strong> Brand Marketing Managers, Influencer Marketing Agencies, and PR &amp; Communications Teams.<br><strong>Intended Sponsors:</strong> Marketing and business decision-makers who require consolidated social media insights to guide strategy, allocate ad budgets, and evaluate campaign ROI.</p></div>
       <div class="card"><h3>Problem statement</h3>
-        <p>EDIT: The current gap in visibility, in one or two sentences.</p></div>
+        <p>Information on audience engagement, influencer effectiveness, consumer sentiment, brand awareness, and ad performance is scattered across separate platforms and data sources—making it difficult for marketing teams to evaluate campaigns, select creators, and make timely, data-driven decisions.</p></div>
       <div class="card"><h3>Value hypothesis</h3>
-        <p>EDIT: Expected benefit (cost avoided, revenue influenced, time saved). Note where the estimate might be optimistic.</p></div>
+        <p>Centralizing multi-platform metrics into a unified Business Intelligence system eliminates manual reporting overhead, prevents wasted ad spend on low-engagement creators, and provides early detection of negative sentiment spikes. <em>Note:</em> Insights currently rely on a synthetic demonstration dataset rather than live API feeds, so real-world conversion lifts are illustrative.</p></div>
     </div>
     <h2 class="sub">Key business questions</h2>
     <div class="card"><ul>
-      <li>EDIT: Which creators drive the most engagement per post?</li>
-      <li>EDIT: How is consumer sentiment about our brand changing over time?</li>
-      <li>EDIT: Which platform gives the best return on content?</li>
-      <li>EDIT: Add up to 8 questions, phrased as the sponsor would ask them.</li>
+      <li>Which content creators demonstrate the highest engagement performance and engagement rates for potential brand partnerships?</li>
+      <li>Which social media platforms and content types generate the highest audience engagement?</li>
+      <li>How does audience engagement change over time across different social media platforms?</li>
+      <li>What are the prevailing audience reaction patterns, and what do they indicate about consumer sentiment and preferences?</li>
+      <li>Which brand pages demonstrate the strongest recorded follower growth and audience following activity?</li>
+      <li>Which advertising campaigns generate the highest number of clicks and demonstrate the best performance relative to their allocated budgets?</li>
+      <li>Which audience demographics demonstrate the highest levels of interaction with published content and advertisements?</li>
+      <li>Which areas of social media marketing are underperforming and require strategic improvement?</li>
     </ul></div>
     <h2 class="sub">Success measures</h2>
     <div class="card"><ul>
-      <li>EDIT: How the sponsor would judge that the solution worked.</li>
+      <li>100% automated ETL ingestion and validation of all 34 source tables (407,228 records) into a structured Star Schema data warehouse (11 dimensions and 15 fact tables).</li>
+      <li>Unified cross-platform comparison enabling decision-makers to benchmark TikTok, Instagram, Facebook, and Twitter/X in a single interactive dashboard.</li>
+      <li>Actionable identification of top-performing creators, high-ROI ad campaigns, and audience demographic segments to guide marketing budget allocation.</li>
     </ul></div>
   </section>
 
@@ -169,11 +175,11 @@
     <h2>Recommendations</h2>
     <p class="lead">Each recommendation is backed by evidence from the dashboard.</p>
     <div class="grid">
-      <div class="card"><h3>EDIT: Recommendation 1</h3><p>Action the sponsor can take, and the numbers that support it.</p></div>
-      <div class="card"><h3>EDIT: Recommendation 2</h3><p>Action the sponsor can take, and the numbers that support it.</p></div>
-      <div class="card"><h3>EDIT: Recommendation 3</h3><p>Action the sponsor can take, and the numbers that support it.</p></div>
+      <div class="card"><h3>Audit &amp; Prioritize High-Engagement Creators</h3><p>Use cross-platform engagement rates, follower demographics, and past campaign history—rather than raw follower counts—to shortlist creators before signing partnership contracts.</p></div>
+      <div class="card"><h3>Reallocate Budget Toward Top-Performing Content Formats</h3><p>Compare interaction volume across photos, videos, posts, and stories (where visual formats such as photos and videos drive the majority of total engagement) and focus ad spend on campaigns with the strongest click-through performance relative to budget.</p></div>
+      <div class="card"><h3>Establish Real-Time Sentiment &amp; Crisis Alerts</h3><p>Continuously monitor reaction patterns, comments, and mention spikes across all four platforms to catch emerging negative brand feedback early and intervene before PR risks escalate.</p></div>
     </div>
-    <p class="asof"><strong>Limitations and assumptions:</strong> EDIT: e.g. the dataset is synthetic; sentiment scores come from an automated model and may misread sarcasm.</p>
+    <p class="asof"><strong>Limitations and assumptions:</strong> The system uses a synthetic social media dataset (407,228 records across 34 CSV files) rather than live platform APIs due to API restrictions and privacy considerations; event tables do not attribute platforms, optional fields retain NULLs, and automated reaction/sentiment classifications may not capture nuanced real-world sarcasm or live user behavior.</p>
   </section>
 
   <!-- USAGE GUIDE -->
@@ -181,22 +187,22 @@
     <h2>Usage Guide</h2>
     <div class="grid">
       <div class="card"><h3>How to navigate</h3>
-        <ul><li>EDIT: Start on the Executive Summary page.</li><li>Use the page tabs at the bottom of the dashboard.</li><li>Use slicers at the top to filter.</li><li>Right-click a chart and choose Drill through for detail.</li></ul></div>
+        <ul><li>Start on the Dashboard Overview / Executive Summary page for headline KPIs.</li><li>Use the page tabs at the bottom of the Power BI report to switch between report views.</li><li>Use slicers (Platform, Gender, Age Group, and Registration Date) to filter visuals dynamically.</li><li>Right-click a chart data point and choose Drill through for granular record details.</li></ul></div>
       <div class="card"><h3>How to read each view</h3>
-        <ul><li>EDIT: Executive Summary: headline results in under two minutes.</li><li>EDIT: Creator Impact: …</li><li>EDIT: Sentiment: …</li></ul></div>
-      <div class="card"><h3>Who to contact</h3><p>EDIT: Name and email of your team contact.</p></div>
+        <ul><li><strong>Overview &amp; Brand Health:</strong> Tracks Daily Active Users (DAU), engagement rate, story views, ad clicks, and follower growth over time.</li><li><strong>Audience Analytics:</strong> Breaks down registered users and platform accounts by gender, age bracket (18–24 up to 55+), and registration trends.</li><li><strong>Creator Impact &amp; Sentiment:</strong> Evaluates top-performing posts, content formats, reaction breakdowns, and campaign click performance.</li></ul></div>
+      <div class="card"><h3>Who to contact</h3><p>Group 2 – ZAGNI Sphere Team (UST College of Science, 3DSA1)<br>Project Lead: Danzel Marie Orrestie G. Fernandez<br>Repository: <a href="https://github.com/danzelmariefernandezsci-pixel/zagnisphere" style="text-decoration:underline">github.com/danzelmariefernandezsci-pixel/zagnisphere</a></p></div>
     </div>
   </section>
 
   <!-- DATA -->
   <section id="data" class="page">
     <h2>Data and Methodology</h2>
-    <p class="lead">Data is combined from at least two sources and cleaned with a repeatable process (EDIT: Power Query, SQL, or Python). The synthetic dataset contains no real personal information.</p>
+    <p class="lead">Data is combined from at least two sources and cleaned with a repeatable process (Python Jupyter Notebook ETL pipeline, Microsoft SQL Server staging &amp; warehouse schemas, and Power BI data modeling). The synthetic dataset contains no real personal information.</p>
     <div class="tablewrap">
       <table>
         <tr><th>Source</th><th>Type</th><th>Rows</th><th>Used for</th></tr>
-        <tr><td>EDIT: Synthetic posts dataset</td><td>CSV file</td><td>EDIT</td><td>EDIT</td></tr>
-        <tr><td>EDIT: Database or API source</td><td>Database / API</td><td>EDIT</td><td>EDIT</td></tr>
+        <tr><td>Original Social Network Database Sample (databasesample.com)</td><td>32 CSV / XLS tables</td><td>Few hundred rows per table (baseline schema)</td><td>Foundational relational schema for users, posts, comments, reactions, groups, events, and ads</td></tr>
+        <tr><td>Expanded Cross-Platform Synthetic Dataset (ChatGPT-6 augmented &amp; Python ETL)</td><td>34 CSV files + 2 Excel workbooks</td><td>407,228 total records across 34 staging tables (11 Dimensions &amp; 15 Fact tables in <code>zagnisphere_dw</code>)</td><td>Cross-platform analytics across Facebook, Instagram, TikTok, and Twitter/X (demographics, engagement, sentiment, and ad performance)</td></tr>
       </table>
     </div>
     <p class="asof">
@@ -209,10 +215,10 @@
   <section id="team" class="page">
     <h2>Our Team</h2>
     <div class="grid">
-      <div class="card"><h3>EDIT: Member name</h3><p>Project lead</p></div>
-      <div class="card"><h3>EDIT: Member name</h3><p>Data engineering owner</p></div>
-      <div class="card"><h3>EDIT: Member name</h3><p>Data modeling owner</p></div>
-      <div class="card"><h3>EDIT: Member name</h3><p>Visualization and reporting owner</p></div>
+      <div class="card"><h3>Fernandez, Danzel Marie Orrestie G.</h3><p>Project lead</p></div>
+      <div class="card"><h3>Galdones, Gwyneth M.</h3><p>Data engineering owner</p></div>
+      <div class="card"><h3>Paez, Enrico Luis</h3><p>Data modeling owner</p></div>
+      <div class="card"><h3>Ruamar, Adrienne Mae</h3><p>Visualization and reporting owner</p></div>
     </div>
   </section>
 
@@ -226,7 +232,7 @@
 
 <footer>
   © 2026 Zagni Sphere. All rights reserved.<br>
-  AI disclosure: EDIT: AI assistance was used to draft the website code; the team reviewed and tested it before use.
+  AI disclosure: AI assistance (ChatGPT-6 and coding assistants) was used to expand the synthetic dataset and draft the website code; the team reviewed, validated, and tested all outputs before use.
 </footer>
 
 <script>
