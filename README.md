@@ -64,7 +64,7 @@ Evaluates advertising campaign performance and allocated budget efficiency.
 | Microsoft SQL Server | Initial staging database |
 | MySQL | Staging database and data warehouse |
 | MySQL Workbench | Database development and management |
-| Google Data Studio | Interactive dashboard visualization |
+| Microsoft PowerBI | Interactive dashboard visualization |
 
 ## Dataset Overview
 
@@ -225,8 +225,8 @@ Zagni Sphere supports business decision-making through three major analytical ar
 
 ## Academic Information
 
-- **Institution:** De La Salle-College of Saint Benilde
-- **Program:** Bachelor of Science in Information Systems
+- **Institution:** University of Santo Tomas
+- **Program:** Bachelor of Science in Data Science & Analytics
 - **Course:** Business Intelligence
 - **Academic Year:** 2026-2027
 
