@@ -17,7 +17,7 @@ interactive analytical dashboards.
 - Python 3
 - MySQL Server
 - MySQL Workbench
-- Google account with access to Google Data Studio
+- Microsoft PowerBI
 
 ### Python Dependencies
 
@@ -112,7 +112,7 @@ explicitly support repeated execution.
 ## 6. Dashboard Configuration
 
 The analytical dashboards were developed using
-Google Data Studio.
+Microsoft PowerBI
 
 ### Data Source Setup
 
