@@ -1,0 +1,418 @@
+id,advertiser_id,budget_usd,content,ends_at,starts_at,target_demographic,title,platform_id
+1,3491,9800.08,Discover our latest collection and community updates.,2025-06-02 04:30:04,2025-03-04 04:30:04,local community,Awareness Campaign 1,3
+2,4356,9231.56,Find helpful resources and member favorites.,2025-02-22 18:13:22,2025-01-04 18:13:22,18-24,Launch Campaign 2,1
+3,4972,13292.79,"Explore new ideas, products, and stories.",2025-11-25 23:03:54,2025-08-23 23:03:54,35-44,Community Campaign 3,1
+4,844,11387.53,Discover our latest collection and community updates.,2024-01-06 14:32:10,2023-12-08 14:32:10,25-34,Product Campaign 4,2
+5,701,6240.78,"Explore new ideas, products, and stories.",2023-11-18 21:08:28,2023-08-06 21:08:28,35-44,Awareness Campaign 5,2
+6,1982,22169.41,Find helpful resources and member favorites.,2025-06-16 01:28:47,2025-04-29 01:28:47,25-34,Launch Campaign 6,3
+7,4836,23415.52,"Explore new ideas, products, and stories.",2026-01-13 00:57:57,2025-09-23 00:57:57,all adults,Awareness Campaign 7,4
+8,3080,15753.81,Learn more about our upcoming event.,2023-07-28 07:02:44,2023-06-14 07:02:44,18-24,Product Campaign 8,3
+9,4240,2657.52,Discover our latest collection and community updates.,2024-11-05 13:38:13,2024-09-11 13:38:13,18-24,Seasonal Campaign 9,2
+10,3419,1528.84,Join the conversation and explore what's new.,2025-04-21 05:16:58,2025-03-16 05:16:58,25-34,Member Campaign 10,2
+11,951,21986.2,Learn more about our upcoming event.,2025-10-07 16:59:41,2025-08-10 16:59:41,35-44,Seasonal Campaign 11,4
+12,1629,11083.39,Join the conversation and explore what's new.,2025-11-30 20:27:48,2025-08-07 20:27:48,all adults,Launch Campaign 12,2
+13,3551,15068.3,Join the conversation and explore what's new.,2023-12-03 00:56:12,2023-08-09 00:56:12,25-34,Launch Campaign 13,2
+14,2751,18620.6,Join the conversation and explore what's new.,2024-06-03 15:46:39,2024-04-26 15:46:39,all adults,Launch Campaign 14,1
+15,2483,21718.86,Join the conversation and explore what's new.,2025-04-22 10:14:50,2025-01-25 10:14:50,35-44,Member Campaign 15,3
+16,4542,14681.63,Join the conversation and explore what's new.,2024-09-13 20:59:04,2024-06-29 20:59:04,all adults,Community Campaign 16,4
+17,2986,16735.57,Learn more about our upcoming event.,2025-05-15 18:14:00,2025-01-18 18:14:00,35-44,Product Campaign 17,3
+18,3125,229.65,Learn more about our upcoming event.,2023-02-06 21:33:37,2023-01-16 21:33:37,35-44,Seasonal Campaign 18,3
+19,49,14226.41,Find helpful resources and member favorites.,2025-10-09 15:02:49,2025-10-02 15:02:49,local community,Member Campaign 19,2
+20,3912,301.01,Discover our latest collection and community updates.,2025-03-06 14:04:28,2025-01-10 14:04:28,45-54,Seasonal Campaign 20,4
+21,222,24660.55,Find helpful resources and member favorites.,2024-03-28 08:10:09,2023-12-24 08:10:09,local community,Awareness Campaign 21,1
+22,2345,15183.79,Join the conversation and explore what's new.,2024-11-04 15:29:53,2024-10-15 15:29:53,25-34,Member Campaign 22,1
+23,2292,11307.51,"Explore new ideas, products, and stories.",2024-12-14 23:31:20,2024-08-18 23:31:20,interest-based,Awareness Campaign 23,3
+24,1814,22370.15,"Explore new ideas, products, and stories.",2025-07-25 06:25:07,2025-05-26 06:25:07,all adults,Member Campaign 24,1
+25,2575,10095.49,Join the conversation and explore what's new.,2023-07-03 04:57:20,2023-06-10 04:57:20,35-44,Community Campaign 25,4
+26,549,4057.31,"Explore new ideas, products, and stories.",2025-06-22 10:54:05,2025-03-02 10:54:05,25-34,Member Campaign 26,3
+27,1432,21974.92,Join the conversation and explore what's new.,2024-08-03 11:26:10,2024-06-21 11:26:10,interest-based,Awareness Campaign 27,2
+28,4064,3704.4,Join the conversation and explore what's new.,2025-10-27 01:44:06,2025-10-13 01:44:06,interest-based,Community Campaign 28,4
+29,286,21451.28,Find helpful resources and member favorites.,2025-02-25 01:29:11,2025-02-14 01:29:11,all adults,Launch Campaign 29,4
+30,4249,8177.96,Learn more about our upcoming event.,2024-05-29 20:22:56,2024-02-20 20:22:56,all adults,Member Campaign 30,1
+31,2867,3787.84,"Explore new ideas, products, and stories.",2024-06-23 19:02:55,2024-03-24 19:02:55,18-24,Seasonal Campaign 31,2
+32,2184,21079.06,Find helpful resources and member favorites.,2026-02-04 12:56:46,2025-11-26 12:56:46,35-44,Seasonal Campaign 32,1
+33,1487,19327.31,"Explore new ideas, products, and stories.",2023-11-15 23:19:20,2023-10-16 23:19:20,35-44,Launch Campaign 33,4
+34,4017,3134.33,Discover our latest collection and community updates.,2023-11-16 01:57:45,2023-08-20 01:57:45,interest-based,Product Campaign 34,1
+35,2738,11737.38,Discover our latest collection and community updates.,2025-11-12 14:17:18,2025-07-18 14:17:18,all adults,Seasonal Campaign 35,3
+36,4382,13673.04,Join the conversation and explore what's new.,2024-02-10 01:29:39,2023-10-15 01:29:39,18-24,Awareness Campaign 36,4
+37,1654,1549.42,Find helpful resources and member favorites.,2024-03-30 18:20:20,2024-03-07 18:20:20,18-24,Member Campaign 37,1
+38,2773,22352.54,Join the conversation and explore what's new.,2025-02-14 01:32:17,2024-11-18 01:32:17,45-54,Product Campaign 38,1
+39,2879,18410.58,Join the conversation and explore what's new.,2023-09-25 18:46:44,2023-06-28 18:46:44,all adults,Member Campaign 39,2
+40,1316,18412.67,Join the conversation and explore what's new.,2025-10-31 05:10:17,2025-07-24 05:10:17,interest-based,Member Campaign 40,3
+41,3831,7207.15,"Explore new ideas, products, and stories.",2024-01-03 07:56:11,2023-11-02 07:56:11,35-44,Product Campaign 41,2
+42,3580,21108.39,Discover our latest collection and community updates.,2025-05-10 06:14:08,2025-02-21 06:14:08,35-44,Community Campaign 42,2
+43,3506,16000.67,Find helpful resources and member favorites.,2023-04-12 13:09:39,2023-04-04 13:09:39,35-44,Launch Campaign 43,2
+44,4554,1234.36,Join the conversation and explore what's new.,2023-11-15 03:38:07,2023-08-24 03:38:07,local community,Seasonal Campaign 44,4
+45,3441,16382.05,Join the conversation and explore what's new.,2023-08-27 07:09:14,2023-07-25 07:09:14,25-34,Member Campaign 45,1
+46,408,19132.31,"Explore new ideas, products, and stories.",2024-06-12 16:10:48,2024-05-15 16:10:48,interest-based,Product Campaign 46,4
+47,2992,1185.99,Join the conversation and explore what's new.,2023-11-17 07:29:14,2023-10-16 07:29:14,25-34,Community Campaign 47,3
+48,753,21567.12,Discover our latest collection and community updates.,2025-02-04 07:17:07,2024-12-31 07:17:07,45-54,Launch Campaign 48,4
+49,201,1972.18,"Explore new ideas, products, and stories.",2024-03-04 06:26:52,2023-11-28 06:26:52,all adults,Member Campaign 49,1
+50,2808,16880.3,"Explore new ideas, products, and stories.",2024-12-13 18:54:58,2024-11-10 18:54:58,18-24,Launch Campaign 50,4
+51,1036,16888.72,Learn more about our upcoming event.,2023-07-08 20:44:08,2023-06-28 20:44:08,35-44,Community Campaign 51,4
+52,593,20546.03,Learn more about our upcoming event.,2024-09-30 02:36:45,2024-06-17 02:36:45,local community,Community Campaign 52,4
+53,294,14495.83,Join the conversation and explore what's new.,2023-04-11 23:18:09,2023-03-01 23:18:09,interest-based,Seasonal Campaign 53,3
+54,3032,548.2,Join the conversation and explore what's new.,2025-11-07 01:21:47,2025-08-02 01:21:47,18-24,Launch Campaign 54,1
+55,4603,16880.22,Find helpful resources and member favorites.,2024-01-06 18:39:41,2023-12-01 18:39:41,18-24,Member Campaign 55,3
+56,4499,1399.88,Discover our latest collection and community updates.,2025-06-10 06:34:39,2025-06-01 06:34:39,interest-based,Awareness Campaign 56,1
+57,1875,24917.84,Find helpful resources and member favorites.,2025-06-24 22:52:58,2025-05-07 22:52:58,18-24,Community Campaign 57,4
+58,2009,2996.34,"Explore new ideas, products, and stories.",2024-12-07 04:09:55,2024-08-24 04:09:55,35-44,Awareness Campaign 58,2
+59,4228,8889.63,Learn more about our upcoming event.,2025-08-22 03:19:34,2025-05-31 03:19:34,interest-based,Seasonal Campaign 59,2
+60,4573,24843.11,Join the conversation and explore what's new.,2023-06-14 16:56:44,2023-04-05 16:56:44,35-44,Product Campaign 60,1
+61,2268,13334.17,Learn more about our upcoming event.,2026-01-08 22:56:58,2025-10-21 22:56:58,interest-based,Product Campaign 61,1
+62,2873,20691.07,Join the conversation and explore what's new.,2024-02-20 16:15:23,2024-02-09 16:15:23,45-54,Member Campaign 62,1
+63,405,3146.48,"Explore new ideas, products, and stories.",2023-12-02 17:52:56,2023-10-05 17:52:56,25-34,Product Campaign 63,3
+64,3236,18938.12,Find helpful resources and member favorites.,2024-09-28 05:40:22,2024-07-16 05:40:22,interest-based,Member Campaign 64,3
+65,2056,22477.76,Join the conversation and explore what's new.,2025-08-27 09:52:35,2025-06-24 09:52:35,25-34,Launch Campaign 65,1
+66,1766,23371.25,Find helpful resources and member favorites.,2023-01-27 22:04:14,2023-01-03 22:04:14,all adults,Awareness Campaign 66,4
+67,3670,15676.25,"Explore new ideas, products, and stories.",2023-06-06 04:36:55,2023-05-16 04:36:55,interest-based,Member Campaign 67,2
+68,1937,6315.01,Join the conversation and explore what's new.,2023-09-29 15:48:12,2023-08-05 15:48:12,25-34,Product Campaign 68,2
+69,2302,3998.97,Find helpful resources and member favorites.,2025-09-25 03:40:54,2025-06-16 03:40:54,18-24,Seasonal Campaign 69,1
+70,1380,19964.8,Join the conversation and explore what's new.,2026-02-17 07:22:03,2025-11-12 07:22:03,25-34,Community Campaign 70,4
+71,838,18948.88,Learn more about our upcoming event.,2023-05-12 02:12:47,2023-04-08 02:12:47,25-34,Awareness Campaign 71,2
+72,1527,18351.33,Learn more about our upcoming event.,2024-10-25 11:34:55,2024-09-20 11:34:55,45-54,Member Campaign 72,4
+73,4885,6001.0,Discover our latest collection and community updates.,2025-08-27 09:53:50,2025-05-17 09:53:50,local community,Product Campaign 73,3
+74,1214,22092.78,Discover our latest collection and community updates.,2025-08-30 17:42:57,2025-06-14 17:42:57,18-24,Seasonal Campaign 74,4
+75,4151,1653.02,"Explore new ideas, products, and stories.",2025-09-13 09:23:21,2025-08-29 09:23:21,18-24,Community Campaign 75,1
+76,2355,3541.55,Discover our latest collection and community updates.,2025-03-13 08:00:41,2025-02-01 08:00:41,45-54,Awareness Campaign 76,3
+77,2281,15713.01,Learn more about our upcoming event.,2025-08-12 20:24:51,2025-07-15 20:24:51,interest-based,Member Campaign 77,3
+78,4424,18302.62,Join the conversation and explore what's new.,2025-10-28 05:21:52,2025-07-16 05:21:52,18-24,Member Campaign 78,1
+79,816,18977.07,Discover our latest collection and community updates.,2023-10-08 13:10:58,2023-06-10 13:10:58,interest-based,Community Campaign 79,4
+80,1526,16621.98,"Explore new ideas, products, and stories.",2023-12-06 06:14:29,2023-08-17 06:14:29,25-34,Launch Campaign 80,3
+81,1302,14781.92,Discover our latest collection and community updates.,2025-09-20 22:21:57,2025-07-15 22:21:57,all adults,Launch Campaign 81,3
+82,1951,10206.62,"Explore new ideas, products, and stories.",2025-11-18 12:16:33,2025-09-14 12:16:33,45-54,Seasonal Campaign 82,3
+83,2993,12854.69,Discover our latest collection and community updates.,2024-10-06 12:56:24,2024-09-28 12:56:24,25-34,Community Campaign 83,2
+84,4640,14137.47,Discover our latest collection and community updates.,2023-10-04 10:56:12,2023-09-10 10:56:12,25-34,Awareness Campaign 84,3
+85,1695,11706.63,"Explore new ideas, products, and stories.",2024-03-19 11:05:36,2024-02-25 11:05:36,25-34,Seasonal Campaign 85,2
+86,2534,19778.21,Learn more about our upcoming event.,2023-06-30 17:32:18,2023-06-06 17:32:18,all adults,Community Campaign 86,3
+87,3566,7453.11,Find helpful resources and member favorites.,2025-02-05 23:53:40,2024-12-22 23:53:40,35-44,Community Campaign 87,4
+88,2709,9821.9,Learn more about our upcoming event.,2025-03-23 10:28:11,2025-01-14 10:28:11,local community,Member Campaign 88,1
+89,1293,7505.86,Learn more about our upcoming event.,2023-04-21 14:12:18,2023-04-12 14:12:18,interest-based,Community Campaign 89,4
+90,1805,24018.76,Learn more about our upcoming event.,2024-04-22 08:10:10,2023-12-30 08:10:10,35-44,Member Campaign 90,4
+91,3332,221.06,Learn more about our upcoming event.,2023-05-23 17:13:35,2023-01-29 17:13:35,18-24,Seasonal Campaign 91,3
+92,4468,23046.08,Learn more about our upcoming event.,2023-11-04 20:45:58,2023-09-25 20:45:58,all adults,Member Campaign 92,1
+93,4221,15451.04,Learn more about our upcoming event.,2023-06-12 15:36:39,2023-03-11 15:36:39,local community,Product Campaign 93,3
+94,4390,6842.38,Join the conversation and explore what's new.,2024-11-04 00:28:37,2024-10-11 00:28:37,local community,Launch Campaign 94,4
+95,4074,7270.6,Learn more about our upcoming event.,2024-03-04 12:12:10,2024-02-26 12:12:10,35-44,Member Campaign 95,2
+96,3144,10309.15,Discover our latest collection and community updates.,2023-09-25 02:39:43,2023-06-27 02:39:43,45-54,Awareness Campaign 96,1
+97,3979,21639.38,Find helpful resources and member favorites.,2024-01-30 07:33:36,2023-10-10 07:33:36,35-44,Awareness Campaign 97,4
+98,816,7045.33,"Explore new ideas, products, and stories.",2023-10-05 17:16:11,2023-08-17 17:16:11,35-44,Product Campaign 98,3
+99,3366,11827.85,Join the conversation and explore what's new.,2025-08-19 22:25:50,2025-06-12 22:25:50,local community,Awareness Campaign 99,4
+100,4210,5285.38,Find helpful resources and member favorites.,2025-03-01 13:12:31,2024-12-18 13:12:31,25-34,Launch Campaign 100,2
+101,2065,10685.72,Find helpful resources and member favorites.,2025-08-02 23:57:33,2025-06-08 23:57:33,35-44,Product Campaign 101,2
+102,320,7358.82,Join the conversation and explore what's new.,2025-03-25 14:09:22,2025-03-10 14:09:22,all adults,Seasonal Campaign 102,4
+103,2548,18695.25,Learn more about our upcoming event.,2025-12-12 05:19:45,2025-09-06 05:19:45,25-34,Community Campaign 103,1
+104,554,1256.86,Find helpful resources and member favorites.,2024-02-09 00:21:56,2023-11-29 00:21:56,interest-based,Product Campaign 104,2
+105,691,6352.06,"Explore new ideas, products, and stories.",2025-02-01 05:49:01,2025-01-19 05:49:01,all adults,Seasonal Campaign 105,4
+106,2344,12044.96,Join the conversation and explore what's new.,2023-08-10 22:00:56,2023-04-18 22:00:56,45-54,Seasonal Campaign 106,1
+107,1140,19099.76,Join the conversation and explore what's new.,2025-07-06 07:24:10,2025-04-06 07:24:10,35-44,Product Campaign 107,2
+108,1059,23456.58,Discover our latest collection and community updates.,2025-09-23 18:08:51,2025-07-31 18:08:51,25-34,Community Campaign 108,4
+109,2784,21344.21,"Explore new ideas, products, and stories.",2023-06-16 08:55:32,2023-05-14 08:55:32,35-44,Member Campaign 109,1
+110,3088,10904.31,Discover our latest collection and community updates.,2024-10-29 03:48:40,2024-08-06 03:48:40,18-24,Product Campaign 110,1
+111,4745,14425.53,Join the conversation and explore what's new.,2023-07-08 21:54:43,2023-05-09 21:54:43,local community,Seasonal Campaign 111,4
+112,2901,1199.63,Join the conversation and explore what's new.,2024-02-13 09:20:49,2024-01-15 09:20:49,25-34,Launch Campaign 112,1
+113,1759,2611.46,Learn more about our upcoming event.,2024-04-12 12:44:05,2023-12-16 12:44:05,interest-based,Awareness Campaign 113,1
+114,2230,9892.92,Find helpful resources and member favorites.,2024-05-24 07:59:27,2024-05-08 07:59:27,local community,Community Campaign 114,1
+115,3490,356.7,Find helpful resources and member favorites.,2025-10-16 17:41:20,2025-07-25 17:41:20,local community,Community Campaign 115,2
+116,4656,4988.59,Discover our latest collection and community updates.,2023-05-23 09:21:25,2023-03-24 09:21:25,interest-based,Community Campaign 116,4
+117,4245,7783.32,Join the conversation and explore what's new.,2025-04-10 04:10:07,2025-01-26 04:10:07,45-54,Product Campaign 117,1
+118,3805,3207.15,Discover our latest collection and community updates.,2025-04-09 07:15:34,2024-12-26 07:15:34,local community,Awareness Campaign 118,1
+119,407,6236.68,Discover our latest collection and community updates.,2024-06-29 15:14:38,2024-03-27 15:14:38,18-24,Launch Campaign 119,3
+120,4519,19301.23,Find helpful resources and member favorites.,2025-03-05 04:23:09,2025-02-25 04:23:09,25-34,Seasonal Campaign 120,1
+121,2173,1133.51,Discover our latest collection and community updates.,2023-07-22 22:50:41,2023-06-24 22:50:41,18-24,Product Campaign 121,1
+122,21,11945.93,Find helpful resources and member favorites.,2025-08-06 05:55:34,2025-06-19 05:55:34,interest-based,Awareness Campaign 122,4
+123,867,10880.05,Find helpful resources and member favorites.,2024-09-09 02:16:18,2024-08-08 02:16:18,45-54,Community Campaign 123,1
+124,1808,7593.25,Learn more about our upcoming event.,2025-12-26 01:16:00,2025-09-25 01:16:00,25-34,Community Campaign 124,1
+125,4153,19114.19,"Explore new ideas, products, and stories.",2025-01-22 07:53:07,2025-01-11 07:53:07,interest-based,Member Campaign 125,2
+126,233,19687.73,"Explore new ideas, products, and stories.",2025-10-23 02:00:32,2025-10-05 02:00:32,18-24,Member Campaign 126,2
+127,901,2182.93,"Explore new ideas, products, and stories.",2023-10-10 18:29:06,2023-08-27 18:29:06,25-34,Community Campaign 127,4
+128,2950,17565.22,Discover our latest collection and community updates.,2024-05-17 19:38:22,2024-04-24 19:38:22,all adults,Awareness Campaign 128,4
+129,756,14928.94,Discover our latest collection and community updates.,2023-09-17 07:15:06,2023-07-05 07:15:06,25-34,Product Campaign 129,2
+130,2507,2652.22,Find helpful resources and member favorites.,2025-01-23 14:56:11,2024-10-04 14:56:11,45-54,Launch Campaign 130,1
+131,336,352.98,Join the conversation and explore what's new.,2023-05-02 15:26:47,2023-03-08 15:26:47,interest-based,Awareness Campaign 131,3
+132,3064,16693.61,"Explore new ideas, products, and stories.",2024-11-28 16:43:10,2024-11-13 16:43:10,local community,Awareness Campaign 132,4
+133,3689,11210.19,Find helpful resources and member favorites.,2024-05-27 22:19:05,2024-04-13 22:19:05,18-24,Awareness Campaign 133,4
+134,1431,10772.34,Discover our latest collection and community updates.,2026-02-02 02:17:56,2025-10-29 02:17:56,18-24,Seasonal Campaign 134,4
+135,1625,17520.57,Join the conversation and explore what's new.,2025-08-19 15:32:04,2025-06-20 15:32:04,all adults,Awareness Campaign 135,4
+136,3541,17158.75,Join the conversation and explore what's new.,2024-10-20 08:24:03,2024-06-30 08:24:03,18-24,Awareness Campaign 136,1
+137,3584,6918.35,Find helpful resources and member favorites.,2024-07-01 08:15:58,2024-06-02 08:15:58,interest-based,Awareness Campaign 137,1
+138,3583,21865.89,Learn more about our upcoming event.,2025-03-13 21:10:47,2025-02-12 21:10:47,local community,Product Campaign 138,3
+139,325,18190.14,Discover our latest collection and community updates.,2025-01-28 12:35:17,2024-10-16 12:35:17,25-34,Launch Campaign 139,4
+140,4668,9364.41,Discover our latest collection and community updates.,2024-09-20 07:05:25,2024-09-04 07:05:25,35-44,Awareness Campaign 140,2
+141,1359,22789.64,Join the conversation and explore what's new.,2025-04-07 00:49:03,2024-12-29 00:49:03,local community,Member Campaign 141,4
+142,4811,15011.07,Find helpful resources and member favorites.,2024-05-22 14:40:41,2024-04-06 14:40:41,45-54,Seasonal Campaign 142,2
+143,1686,18492.3,"Explore new ideas, products, and stories.",2024-02-27 18:12:43,2023-11-13 18:12:43,18-24,Member Campaign 143,1
+144,939,16838.02,"Explore new ideas, products, and stories.",2025-01-08 07:29:06,2024-10-17 07:29:06,interest-based,Member Campaign 144,1
+145,1783,3508.02,Discover our latest collection and community updates.,2023-08-30 15:04:27,2023-05-07 15:04:27,all adults,Community Campaign 145,3
+146,3951,20196.03,"Explore new ideas, products, and stories.",2025-05-24 18:28:23,2025-02-06 18:28:23,25-34,Community Campaign 146,4
+147,4013,11597.05,Discover our latest collection and community updates.,2025-01-29 21:13:31,2025-01-19 21:13:31,35-44,Awareness Campaign 147,4
+148,3952,23096.02,Find helpful resources and member favorites.,2023-03-03 23:56:26,2023-01-15 23:56:26,interest-based,Member Campaign 148,3
+149,645,13946.06,Find helpful resources and member favorites.,2023-05-06 22:16:13,2023-02-25 22:16:13,18-24,Member Campaign 149,4
+150,797,2144.99,Join the conversation and explore what's new.,2024-09-08 10:39:04,2024-07-31 10:39:04,local community,Awareness Campaign 150,1
+151,2824,17991.83,Join the conversation and explore what's new.,2025-09-23 01:13:37,2025-09-13 01:13:37,35-44,Seasonal Campaign 151,4
+152,2466,10537.6,Discover our latest collection and community updates.,2024-02-15 02:50:35,2023-11-12 02:50:35,45-54,Product Campaign 152,4
+153,2394,1622.73,Find helpful resources and member favorites.,2025-07-07 22:52:48,2025-06-28 22:52:48,45-54,Product Campaign 153,2
+154,2779,21448.67,Discover our latest collection and community updates.,2024-02-01 19:05:17,2024-01-18 19:05:17,45-54,Launch Campaign 154,3
+155,2502,5872.62,Join the conversation and explore what's new.,2025-06-08 17:31:15,2025-05-30 17:31:15,local community,Seasonal Campaign 155,3
+156,1563,8367.27,Find helpful resources and member favorites.,2025-05-10 15:15:14,2025-01-16 15:15:14,25-34,Launch Campaign 156,4
+157,188,10442.75,Learn more about our upcoming event.,2023-08-11 13:35:43,2023-06-01 13:35:43,local community,Awareness Campaign 157,1
+158,3793,1379.71,Join the conversation and explore what's new.,2023-12-28 13:32:28,2023-10-04 13:32:28,local community,Community Campaign 158,2
+159,1702,18322.27,Discover our latest collection and community updates.,2024-03-23 12:22:22,2024-02-20 12:22:22,all adults,Product Campaign 159,2
+160,464,15421.32,Join the conversation and explore what's new.,2023-04-11 18:44:40,2023-02-11 18:44:40,all adults,Seasonal Campaign 160,1
+161,593,18782.17,Discover our latest collection and community updates.,2024-07-01 10:27:20,2024-05-03 10:27:20,25-34,Awareness Campaign 161,3
+162,1746,23481.15,"Explore new ideas, products, and stories.",2024-04-07 05:47:16,2024-01-07 05:47:16,25-34,Product Campaign 162,1
+163,2906,5948.75,"Explore new ideas, products, and stories.",2024-07-31 08:41:05,2024-06-21 08:41:05,local community,Awareness Campaign 163,2
+164,2601,11126.5,Discover our latest collection and community updates.,2024-11-02 17:00:35,2024-07-05 17:00:35,local community,Launch Campaign 164,3
+165,2890,1411.95,"Explore new ideas, products, and stories.",2025-08-11 17:05:22,2025-07-28 17:05:22,interest-based,Seasonal Campaign 165,4
+166,3307,10791.93,Discover our latest collection and community updates.,2025-07-12 16:07:18,2025-04-25 16:07:18,18-24,Member Campaign 166,2
+167,1361,6539.28,Discover our latest collection and community updates.,2023-06-11 16:51:03,2023-04-19 16:51:03,25-34,Member Campaign 167,4
+168,1302,6660.77,"Explore new ideas, products, and stories.",2024-08-06 09:23:15,2024-04-27 09:23:15,35-44,Product Campaign 168,3
+169,4106,24039.87,Join the conversation and explore what's new.,2023-07-07 20:52:42,2023-04-30 20:52:42,local community,Member Campaign 169,2
+170,2990,9092.65,Learn more about our upcoming event.,2025-03-10 03:04:18,2025-02-03 03:04:18,35-44,Community Campaign 170,3
+171,4847,2430.6,"Explore new ideas, products, and stories.",2025-09-24 19:19:30,2025-08-25 19:19:30,35-44,Launch Campaign 171,1
+172,670,784.28,Find helpful resources and member favorites.,2024-02-01 22:43:13,2024-01-25 22:43:13,interest-based,Member Campaign 172,1
+173,3819,5697.13,"Explore new ideas, products, and stories.",2023-09-24 05:28:34,2023-06-27 05:28:34,35-44,Launch Campaign 173,4
+174,4912,6393.79,Find helpful resources and member favorites.,2025-06-30 17:05:32,2025-05-14 17:05:32,35-44,Awareness Campaign 174,3
+175,3662,8579.35,"Explore new ideas, products, and stories.",2024-07-20 03:31:11,2024-06-07 03:31:11,35-44,Awareness Campaign 175,1
+176,2289,18635.78,Join the conversation and explore what's new.,2025-09-21 00:34:06,2025-07-06 00:34:06,25-34,Product Campaign 176,4
+177,2340,12128.42,Find helpful resources and member favorites.,2024-11-25 05:43:30,2024-10-02 05:43:30,25-34,Seasonal Campaign 177,4
+178,2152,24283.34,"Explore new ideas, products, and stories.",2023-08-27 13:55:22,2023-08-14 13:55:22,35-44,Seasonal Campaign 178,3
+179,3431,18820.27,Discover our latest collection and community updates.,2025-03-29 07:38:01,2025-01-01 07:38:01,all adults,Launch Campaign 179,4
+180,157,8810.67,Join the conversation and explore what's new.,2025-08-21 01:45:47,2025-07-21 01:45:47,all adults,Member Campaign 180,4
+181,446,11064.7,Find helpful resources and member favorites.,2023-07-23 18:42:00,2023-06-14 18:42:00,18-24,Seasonal Campaign 181,2
+182,3921,12373.86,Discover our latest collection and community updates.,2023-08-19 07:48:55,2023-05-25 07:48:55,local community,Awareness Campaign 182,3
+183,181,17306.78,Find helpful resources and member favorites.,2023-08-18 01:43:10,2023-07-11 01:43:10,45-54,Launch Campaign 183,1
+184,756,18686.28,Learn more about our upcoming event.,2024-04-15 22:00:49,2024-03-01 22:00:49,35-44,Seasonal Campaign 184,2
+185,1400,3272.09,"Explore new ideas, products, and stories.",2023-08-11 11:37:33,2023-07-05 11:37:33,all adults,Awareness Campaign 185,1
+186,1157,9442.46,Find helpful resources and member favorites.,2025-05-31 09:50:58,2025-03-28 09:50:58,25-34,Seasonal Campaign 186,4
+187,783,7125.99,"Explore new ideas, products, and stories.",2023-10-23 22:22:14,2023-07-23 22:22:14,local community,Seasonal Campaign 187,4
+188,1349,16084.47,"Explore new ideas, products, and stories.",2026-01-06 23:36:58,2025-10-17 23:36:58,18-24,Product Campaign 188,3
+189,3851,22975.88,Find helpful resources and member favorites.,2025-11-11 05:16:40,2025-09-24 05:16:40,interest-based,Member Campaign 189,4
+190,2864,10521.72,"Explore new ideas, products, and stories.",2025-10-08 09:27:06,2025-09-09 09:27:06,18-24,Product Campaign 190,3
+191,4408,4818.93,Discover our latest collection and community updates.,2024-08-23 07:43:29,2024-05-11 07:43:29,18-24,Seasonal Campaign 191,4
+192,3555,4982.18,Discover our latest collection and community updates.,2025-07-08 21:52:29,2025-05-19 21:52:29,25-34,Community Campaign 192,4
+193,3404,9656.33,"Explore new ideas, products, and stories.",2025-12-21 14:11:48,2025-09-03 14:11:48,45-54,Awareness Campaign 193,2
+194,4105,13556.25,Join the conversation and explore what's new.,2025-07-13 17:33:33,2025-07-03 17:33:33,all adults,Seasonal Campaign 194,3
+195,1912,16845.76,Find helpful resources and member favorites.,2026-01-16 15:00:44,2025-11-02 15:00:44,35-44,Product Campaign 195,3
+196,3684,22640.0,"Explore new ideas, products, and stories.",2023-05-14 02:28:09,2023-03-31 02:28:09,local community,Community Campaign 196,3
+197,1512,15527.61,Learn more about our upcoming event.,2025-10-04 02:54:41,2025-07-23 02:54:41,35-44,Product Campaign 197,2
+198,4309,5175.87,Learn more about our upcoming event.,2024-02-12 09:12:36,2023-10-26 09:12:36,35-44,Launch Campaign 198,2
+199,3815,3174.1,Discover our latest collection and community updates.,2023-12-27 10:50:16,2023-11-23 10:50:16,25-34,Product Campaign 199,3
+200,3525,6031.86,"Explore new ideas, products, and stories.",2024-10-06 08:43:33,2024-07-16 08:43:33,35-44,Awareness Campaign 200,4
+201,3887,10369.5,"Explore new ideas, products, and stories.",2023-08-19 03:18:49,2023-07-20 03:18:49,45-54,Member Campaign 201,4
+202,4294,17039.98,"Explore new ideas, products, and stories.",2024-07-24 04:56:10,2024-04-22 04:56:10,45-54,Launch Campaign 202,1
+203,1864,20556.31,Learn more about our upcoming event.,2023-05-13 09:07:57,2023-02-13 09:07:57,18-24,Seasonal Campaign 203,2
+204,2401,7141.3,Find helpful resources and member favorites.,2023-03-19 19:10:31,2023-03-11 19:10:31,45-54,Community Campaign 204,3
+205,2472,10716.17,Learn more about our upcoming event.,2024-02-09 06:41:04,2023-10-18 06:41:04,35-44,Product Campaign 205,2
+206,2189,15779.52,"Explore new ideas, products, and stories.",2024-09-12 16:31:12,2024-06-13 16:31:12,interest-based,Launch Campaign 206,1
+207,4796,8907.75,Find helpful resources and member favorites.,2025-08-27 11:20:51,2025-07-19 11:20:51,interest-based,Awareness Campaign 207,1
+208,4594,9162.63,"Explore new ideas, products, and stories.",2025-03-26 04:35:59,2024-12-20 04:35:59,35-44,Launch Campaign 208,2
+209,2490,18695.45,Learn more about our upcoming event.,2023-05-23 21:42:44,2023-03-11 21:42:44,45-54,Awareness Campaign 209,1
+210,1584,11091.11,Join the conversation and explore what's new.,2023-06-09 14:02:41,2023-04-11 14:02:41,18-24,Product Campaign 210,4
+211,2198,4099.28,Find helpful resources and member favorites.,2025-10-06 10:50:54,2025-07-22 10:50:54,35-44,Member Campaign 211,3
+212,3855,24313.88,Join the conversation and explore what's new.,2023-06-11 01:18:02,2023-06-03 01:18:02,all adults,Seasonal Campaign 212,4
+213,2061,10059.24,Find helpful resources and member favorites.,2023-08-10 05:03:43,2023-06-20 05:03:43,interest-based,Member Campaign 213,1
+214,3663,14941.98,Discover our latest collection and community updates.,2023-09-08 13:39:41,2023-07-01 13:39:41,all adults,Seasonal Campaign 214,2
+215,30,17983.35,Join the conversation and explore what's new.,2023-11-09 02:46:18,2023-11-01 02:46:18,35-44,Seasonal Campaign 215,4
+216,4343,18932.4,Find helpful resources and member favorites.,2025-05-29 14:50:41,2025-02-24 14:50:41,local community,Community Campaign 216,4
+217,1575,4808.71,Learn more about our upcoming event.,2023-08-06 05:40:52,2023-07-12 05:40:52,18-24,Seasonal Campaign 217,1
+218,1957,6946.62,Join the conversation and explore what's new.,2024-10-19 11:01:09,2024-06-24 11:01:09,interest-based,Launch Campaign 218,1
+219,4537,24047.2,Find helpful resources and member favorites.,2025-03-27 22:31:38,2025-03-07 22:31:38,all adults,Awareness Campaign 219,4
+220,2248,17659.89,Learn more about our upcoming event.,2023-06-29 20:02:32,2023-05-08 20:02:32,45-54,Product Campaign 220,2
+221,4037,22811.27,Join the conversation and explore what's new.,2024-12-04 13:46:12,2024-09-17 13:46:12,local community,Community Campaign 221,2
+222,1957,12488.32,Learn more about our upcoming event.,2024-01-04 17:10:59,2023-09-26 17:10:59,local community,Seasonal Campaign 222,3
+223,2617,15500.44,Discover our latest collection and community updates.,2024-12-03 06:20:08,2024-11-11 06:20:08,interest-based,Community Campaign 223,2
+224,3213,6921.45,"Explore new ideas, products, and stories.",2024-02-02 15:46:02,2023-10-07 15:46:02,18-24,Community Campaign 224,1
+225,4756,5366.19,"Explore new ideas, products, and stories.",2024-10-10 20:23:23,2024-07-31 20:23:23,35-44,Member Campaign 225,2
+226,1735,16122.28,"Explore new ideas, products, and stories.",2025-03-08 15:28:02,2025-02-12 15:28:02,interest-based,Community Campaign 226,1
+227,852,16789.8,Learn more about our upcoming event.,2024-06-12 21:49:37,2024-05-21 21:49:37,interest-based,Awareness Campaign 227,2
+228,4734,20758.89,"Explore new ideas, products, and stories.",2024-12-06 11:07:43,2024-08-24 11:07:43,35-44,Member Campaign 228,4
+229,2670,24539.81,Learn more about our upcoming event.,2024-03-16 06:44:07,2023-11-17 06:44:07,35-44,Member Campaign 229,2
+230,2734,12320.43,Join the conversation and explore what's new.,2025-12-11 10:26:07,2025-10-27 10:26:07,local community,Awareness Campaign 230,1
+231,4240,6212.95,Find helpful resources and member favorites.,2025-05-17 00:48:43,2025-04-16 00:48:43,25-34,Community Campaign 231,3
+232,3604,9575.31,Join the conversation and explore what's new.,2023-04-06 10:31:50,2023-03-23 10:31:50,all adults,Seasonal Campaign 232,4
+233,3878,22490.89,Find helpful resources and member favorites.,2024-02-12 09:50:14,2024-01-19 09:50:14,local community,Seasonal Campaign 233,2
+234,486,20082.42,Discover our latest collection and community updates.,2023-05-10 11:58:57,2023-04-08 11:58:57,45-54,Product Campaign 234,4
+235,229,16735.42,"Explore new ideas, products, and stories.",2024-06-30 16:02:26,2024-03-27 16:02:26,all adults,Launch Campaign 235,3
+236,1968,13882.47,"Explore new ideas, products, and stories.",2025-10-17 07:28:53,2025-09-14 07:28:53,25-34,Product Campaign 236,2
+237,1083,8300.71,Learn more about our upcoming event.,2025-08-21 04:40:14,2025-05-10 04:40:14,all adults,Launch Campaign 237,2
+238,3567,2859.98,Discover our latest collection and community updates.,2023-08-25 08:29:43,2023-04-27 08:29:43,35-44,Launch Campaign 238,3
+239,3092,24016.12,Learn more about our upcoming event.,2024-06-03 21:08:02,2024-03-13 21:08:02,all adults,Launch Campaign 239,3
+240,965,23785.06,Discover our latest collection and community updates.,2024-03-01 05:46:06,2023-11-24 05:46:06,local community,Launch Campaign 240,2
+241,4349,21908.53,Discover our latest collection and community updates.,2025-07-01 00:39:55,2025-06-12 00:39:55,35-44,Launch Campaign 241,4
+242,4137,8865.44,Join the conversation and explore what's new.,2024-08-20 13:25:38,2024-08-13 13:25:38,18-24,Seasonal Campaign 242,2
+243,124,11099.29,"Explore new ideas, products, and stories.",2025-12-14 18:18:13,2025-08-24 18:18:13,interest-based,Seasonal Campaign 243,1
+244,4282,1987.55,Learn more about our upcoming event.,2024-05-18 03:30:30,2024-01-25 03:30:30,25-34,Seasonal Campaign 244,2
+245,4749,4597.63,"Explore new ideas, products, and stories.",2025-05-05 20:52:33,2025-03-22 20:52:33,interest-based,Launch Campaign 245,3
+246,2285,4981.42,Discover our latest collection and community updates.,2023-11-13 04:40:57,2023-09-21 04:40:57,18-24,Product Campaign 246,4
+247,3691,5382.63,Learn more about our upcoming event.,2023-06-12 11:31:08,2023-05-01 11:31:08,45-54,Product Campaign 247,3
+248,1727,16902.93,Learn more about our upcoming event.,2025-04-02 01:37:59,2025-01-06 01:37:59,25-34,Launch Campaign 248,4
+249,770,8112.01,Find helpful resources and member favorites.,2024-11-20 20:29:03,2024-11-13 20:29:03,18-24,Member Campaign 249,1
+250,3191,5972.95,Learn more about our upcoming event.,2023-11-23 00:13:46,2023-11-01 00:13:46,local community,Launch Campaign 250,1
+251,1222,3100.36,"Explore new ideas, products, and stories.",2023-11-13 11:50:21,2023-10-27 11:50:21,interest-based,Awareness Campaign 251,2
+252,2543,19505.25,"Explore new ideas, products, and stories.",2025-03-17 23:51:33,2025-02-26 23:51:33,interest-based,Community Campaign 252,2
+253,1024,2458.37,Discover our latest collection and community updates.,2023-09-09 23:12:35,2023-08-15 23:12:35,all adults,Community Campaign 253,4
+254,746,5221.38,Join the conversation and explore what's new.,2023-08-17 23:26:06,2023-07-06 23:26:06,local community,Launch Campaign 254,2
+255,1625,19192.38,Find helpful resources and member favorites.,2023-07-20 03:44:17,2023-04-07 03:44:17,25-34,Community Campaign 255,3
+256,4524,3806.05,Join the conversation and explore what's new.,2024-11-07 23:16:50,2024-07-11 23:16:50,45-54,Community Campaign 256,3
+257,3003,5033.87,Learn more about our upcoming event.,2025-08-05 02:04:15,2025-06-22 02:04:15,all adults,Community Campaign 257,1
+258,2276,23840.26,"Explore new ideas, products, and stories.",2025-05-03 19:43:19,2025-02-25 19:43:19,interest-based,Seasonal Campaign 258,4
+259,3030,19211.65,"Explore new ideas, products, and stories.",2024-04-09 01:07:08,2024-03-05 01:07:08,25-34,Awareness Campaign 259,2
+260,3171,16682.88,Join the conversation and explore what's new.,2024-12-22 01:13:23,2024-11-24 01:13:23,18-24,Awareness Campaign 260,2
+261,4884,21174.58,Learn more about our upcoming event.,2024-12-03 00:34:13,2024-08-31 00:34:13,interest-based,Launch Campaign 261,2
+262,2120,16306.83,Learn more about our upcoming event.,2025-01-18 02:17:20,2024-12-23 02:17:20,45-54,Member Campaign 262,2
+263,1869,4736.67,Join the conversation and explore what's new.,2024-12-30 02:29:33,2024-10-19 02:29:33,interest-based,Community Campaign 263,2
+264,2816,20952.65,Learn more about our upcoming event.,2023-06-10 19:40:48,2023-03-31 19:40:48,interest-based,Seasonal Campaign 264,1
+265,742,7369.24,Discover our latest collection and community updates.,2024-01-01 12:13:23,2023-09-20 12:13:23,interest-based,Awareness Campaign 265,4
+266,494,973.94,Join the conversation and explore what's new.,2024-09-24 02:23:25,2024-09-15 02:23:25,local community,Member Campaign 266,4
+267,3213,20552.3,"Explore new ideas, products, and stories.",2023-05-03 19:04:32,2023-03-16 19:04:32,45-54,Launch Campaign 267,4
+268,2448,11790.99,Discover our latest collection and community updates.,2025-04-02 21:47:56,2024-12-07 21:47:56,25-34,Awareness Campaign 268,3
+269,2683,19101.3,Join the conversation and explore what's new.,2024-12-12 09:11:48,2024-10-23 09:11:48,18-24,Launch Campaign 269,1
+270,1570,7289.48,Learn more about our upcoming event.,2025-05-20 05:26:43,2025-04-17 05:26:43,18-24,Awareness Campaign 270,2
+271,73,261.29,Join the conversation and explore what's new.,2023-08-18 10:59:52,2023-07-28 10:59:52,all adults,Awareness Campaign 271,3
+272,2505,22418.02,Join the conversation and explore what's new.,2025-02-04 10:36:52,2024-11-27 10:36:52,all adults,Member Campaign 272,4
+273,2853,24074.99,"Explore new ideas, products, and stories.",2026-01-13 13:16:02,2025-10-06 13:16:02,35-44,Member Campaign 273,3
+274,2726,10952.71,Join the conversation and explore what's new.,2024-09-04 23:26:55,2024-05-24 23:26:55,45-54,Awareness Campaign 274,1
+275,3209,21914.53,Discover our latest collection and community updates.,2025-12-25 14:46:25,2025-09-10 14:46:25,25-34,Awareness Campaign 275,3
+276,4714,11113.86,Find helpful resources and member favorites.,2025-07-07 15:37:26,2025-06-18 15:37:26,18-24,Launch Campaign 276,3
+277,96,18976.99,Find helpful resources and member favorites.,2025-12-22 12:51:08,2025-11-17 12:51:08,all adults,Member Campaign 277,4
+278,1235,23871.84,"Explore new ideas, products, and stories.",2025-10-14 17:22:05,2025-06-18 17:22:05,18-24,Product Campaign 278,4
+279,2138,3996.22,Learn more about our upcoming event.,2024-05-15 15:57:53,2024-02-27 15:57:53,25-34,Member Campaign 279,4
+280,1895,2302.17,"Explore new ideas, products, and stories.",2025-01-08 09:26:39,2024-12-02 09:26:39,25-34,Product Campaign 280,1
+281,3852,1764.24,Learn more about our upcoming event.,2025-12-22 02:53:24,2025-09-05 02:53:24,35-44,Community Campaign 281,4
+282,3406,9620.95,Join the conversation and explore what's new.,2024-10-24 03:58:10,2024-07-17 03:58:10,45-54,Member Campaign 282,3
+283,3731,519.48,Find helpful resources and member favorites.,2024-04-25 01:14:25,2024-03-10 01:14:25,local community,Launch Campaign 283,2
+284,3894,12501.34,Discover our latest collection and community updates.,2025-05-26 04:41:33,2025-03-10 04:41:33,35-44,Seasonal Campaign 284,1
+285,4495,22617.44,Join the conversation and explore what's new.,2023-10-02 12:51:16,2023-07-15 12:51:16,45-54,Awareness Campaign 285,2
+286,187,6976.5,Find helpful resources and member favorites.,2025-10-05 05:13:33,2025-08-28 05:13:33,local community,Seasonal Campaign 286,3
+287,2184,8994.82,"Explore new ideas, products, and stories.",2023-09-27 07:22:29,2023-07-03 07:22:29,35-44,Awareness Campaign 287,2
+288,4779,15035.42,"Explore new ideas, products, and stories.",2024-10-24 21:07:15,2024-09-20 21:07:15,interest-based,Product Campaign 288,3
+289,3081,1661.18,Discover our latest collection and community updates.,2024-07-24 15:41:50,2024-07-08 15:41:50,18-24,Community Campaign 289,3
+290,2542,9488.82,"Explore new ideas, products, and stories.",2025-10-31 00:05:30,2025-09-24 00:05:30,all adults,Awareness Campaign 290,2
+291,2846,10284.52,"Explore new ideas, products, and stories.",2023-09-06 04:17:47,2023-08-09 04:17:47,all adults,Community Campaign 291,3
+292,2450,5451.66,Join the conversation and explore what's new.,2025-12-24 12:06:17,2025-10-02 12:06:17,local community,Community Campaign 292,2
+293,3939,7251.91,Learn more about our upcoming event.,2025-10-27 10:27:28,2025-09-16 10:27:28,interest-based,Member Campaign 293,1
+294,3898,10042.81,Learn more about our upcoming event.,2025-01-24 22:57:18,2024-10-25 22:57:18,25-34,Product Campaign 294,1
+295,3597,675.6,Discover our latest collection and community updates.,2024-01-20 09:29:37,2023-10-13 09:29:37,25-34,Community Campaign 295,3
+296,590,13263.49,Discover our latest collection and community updates.,2023-04-16 23:50:44,2023-02-15 23:50:44,25-34,Seasonal Campaign 296,4
+297,227,22249.13,Find helpful resources and member favorites.,2024-08-11 15:27:58,2024-05-26 15:27:58,interest-based,Community Campaign 297,3
+298,4855,9488.71,Join the conversation and explore what's new.,2024-10-05 11:59:28,2024-06-20 11:59:28,25-34,Launch Campaign 298,1
+299,1504,12819.92,Discover our latest collection and community updates.,2024-09-12 16:16:57,2024-06-12 16:16:57,45-54,Seasonal Campaign 299,2
+300,3973,13805.18,Discover our latest collection and community updates.,2023-08-07 13:15:52,2023-07-01 13:15:52,45-54,Launch Campaign 300,4
+301,65,13004.77,Learn more about our upcoming event.,2023-07-04 12:28:20,2023-04-19 12:28:20,local community,Awareness Campaign 301,2
+302,3852,20300.39,Find helpful resources and member favorites.,2025-05-30 15:40:56,2025-05-19 15:40:56,35-44,Launch Campaign 302,1
+303,3993,13266.83,Find helpful resources and member favorites.,2024-12-16 13:04:24,2024-11-13 13:04:24,45-54,Product Campaign 303,3
+304,2188,8361.11,Discover our latest collection and community updates.,2025-09-26 13:55:49,2025-06-05 13:55:49,45-54,Launch Campaign 304,1
+305,2359,8406.3,Discover our latest collection and community updates.,2023-06-30 06:43:25,2023-04-12 06:43:25,18-24,Awareness Campaign 305,2
+306,178,21867.55,Discover our latest collection and community updates.,2023-12-20 14:50:15,2023-10-27 14:50:15,25-34,Member Campaign 306,4
+307,4958,20328.69,Learn more about our upcoming event.,2025-06-23 07:41:14,2025-05-29 07:41:14,interest-based,Seasonal Campaign 307,3
+308,1745,13737.77,Learn more about our upcoming event.,2025-04-02 03:02:01,2025-01-21 03:02:01,all adults,Seasonal Campaign 308,4
+309,4654,4710.78,"Explore new ideas, products, and stories.",2024-08-21 10:32:16,2024-05-14 10:32:16,18-24,Seasonal Campaign 309,3
+310,3955,18542.19,"Explore new ideas, products, and stories.",2025-08-04 03:31:54,2025-07-25 03:31:54,18-24,Member Campaign 310,4
+311,2467,2360.99,Find helpful resources and member favorites.,2023-06-14 10:08:45,2023-04-16 10:08:45,18-24,Launch Campaign 311,2
+312,2214,14973.83,Learn more about our upcoming event.,2024-07-18 23:55:03,2024-04-08 23:55:03,45-54,Product Campaign 312,3
+313,3888,22875.44,"Explore new ideas, products, and stories.",2025-07-14 18:34:38,2025-06-15 18:34:38,18-24,Launch Campaign 313,2
+314,2266,5138.29,"Explore new ideas, products, and stories.",2024-05-06 18:19:11,2024-04-22 18:19:11,45-54,Seasonal Campaign 314,2
+315,3150,14105.17,Find helpful resources and member favorites.,2023-08-20 22:30:59,2023-07-25 22:30:59,local community,Seasonal Campaign 315,1
+316,104,22536.39,Join the conversation and explore what's new.,2024-03-15 15:47:05,2023-11-18 15:47:05,local community,Awareness Campaign 316,4
+317,2210,806.85,Learn more about our upcoming event.,2024-10-22 04:29:25,2024-08-12 04:29:25,interest-based,Awareness Campaign 317,4
+318,4214,17128.07,Join the conversation and explore what's new.,2024-12-28 09:04:49,2024-11-15 09:04:49,45-54,Community Campaign 318,4
+319,4436,12945.75,Discover our latest collection and community updates.,2025-06-18 21:19:13,2025-04-22 21:19:13,local community,Seasonal Campaign 319,1
+320,1519,6761.9,Join the conversation and explore what's new.,2024-03-26 01:22:37,2023-12-18 01:22:37,all adults,Seasonal Campaign 320,3
+321,3620,24651.64,Find helpful resources and member favorites.,2025-03-30 14:20:12,2024-12-30 14:20:12,local community,Product Campaign 321,3
+322,4226,12486.97,Discover our latest collection and community updates.,2025-09-15 19:47:44,2025-07-25 19:47:44,all adults,Awareness Campaign 322,1
+323,4918,23517.96,Join the conversation and explore what's new.,2025-06-23 16:31:07,2025-04-04 16:31:07,25-34,Community Campaign 323,4
+324,3190,19839.52,Join the conversation and explore what's new.,2025-01-14 06:33:01,2025-01-01 06:33:01,18-24,Member Campaign 324,3
+325,957,9733.46,"Explore new ideas, products, and stories.",2023-04-19 18:00:03,2023-02-18 18:00:03,35-44,Awareness Campaign 325,2
+326,1051,15132.95,Join the conversation and explore what's new.,2023-10-10 06:45:53,2023-09-13 06:45:53,interest-based,Seasonal Campaign 326,3
+327,1145,6768.95,Learn more about our upcoming event.,2025-10-17 23:46:15,2025-08-24 23:46:15,interest-based,Community Campaign 327,3
+328,3011,23281.02,Learn more about our upcoming event.,2024-01-06 04:59:16,2023-09-08 04:59:16,45-54,Seasonal Campaign 328,1
+329,4335,14791.08,Learn more about our upcoming event.,2024-04-23 14:08:42,2024-02-01 14:08:42,local community,Seasonal Campaign 329,1
+330,2245,13979.58,Find helpful resources and member favorites.,2023-08-24 22:59:18,2023-05-11 22:59:18,interest-based,Seasonal Campaign 330,1
+331,3829,15888.37,Learn more about our upcoming event.,2023-12-21 22:14:25,2023-08-28 22:14:25,35-44,Product Campaign 331,1
+332,3881,15297.79,Discover our latest collection and community updates.,2024-05-10 07:51:30,2024-04-25 07:51:30,18-24,Seasonal Campaign 332,3
+333,3354,21111.22,Join the conversation and explore what's new.,2023-12-23 01:34:09,2023-11-22 01:34:09,interest-based,Seasonal Campaign 333,2
+334,8,7852.16,Learn more about our upcoming event.,2025-06-15 22:23:44,2025-03-12 22:23:44,all adults,Community Campaign 334,4
+335,670,1765.54,Learn more about our upcoming event.,2024-01-31 12:40:53,2023-12-22 12:40:53,local community,Member Campaign 335,4
+336,3916,19282.0,Discover our latest collection and community updates.,2024-11-04 04:51:44,2024-08-18 04:51:44,interest-based,Member Campaign 336,3
+337,224,22710.05,Join the conversation and explore what's new.,2023-08-05 23:30:56,2023-04-10 23:30:56,all adults,Product Campaign 337,2
+338,4677,14592.96,Learn more about our upcoming event.,2023-11-23 13:07:33,2023-11-07 13:07:33,local community,Seasonal Campaign 338,3
+339,3507,15524.5,Discover our latest collection and community updates.,2023-03-27 13:41:11,2023-01-03 13:41:11,18-24,Seasonal Campaign 339,3
+340,3936,10638.17,"Explore new ideas, products, and stories.",2023-08-18 00:55:51,2023-05-24 00:55:51,interest-based,Seasonal Campaign 340,2
+341,3520,11828.23,Learn more about our upcoming event.,2024-09-29 13:20:34,2024-09-12 13:20:34,local community,Community Campaign 341,1
+342,1937,10420.02,Find helpful resources and member favorites.,2023-05-29 21:05:04,2023-04-15 21:05:04,45-54,Awareness Campaign 342,1
+343,4477,6843.03,Learn more about our upcoming event.,2026-01-12 13:58:05,2025-11-18 13:58:05,interest-based,Awareness Campaign 343,1
+344,1485,6755.85,Find helpful resources and member favorites.,2024-01-22 23:51:12,2023-10-31 23:51:12,18-24,Seasonal Campaign 344,1
+345,1170,515.19,Discover our latest collection and community updates.,2025-05-31 13:37:53,2025-03-12 13:37:53,35-44,Member Campaign 345,4
+346,101,16062.37,Learn more about our upcoming event.,2025-07-18 15:17:08,2025-05-03 15:17:08,45-54,Seasonal Campaign 346,1
+347,1440,20876.32,Find helpful resources and member favorites.,2025-07-22 08:06:12,2025-05-28 08:06:12,interest-based,Community Campaign 347,2
+348,3541,11607.53,Join the conversation and explore what's new.,2025-01-07 22:21:49,2024-10-31 22:21:49,local community,Awareness Campaign 348,2
+349,289,12859.93,Discover our latest collection and community updates.,2024-12-22 09:50:46,2024-10-27 09:50:46,interest-based,Seasonal Campaign 349,2
+350,1283,9257.25,"Explore new ideas, products, and stories.",2024-10-23 11:20:00,2024-07-18 11:20:00,25-34,Member Campaign 350,3
+351,2902,21874.98,Learn more about our upcoming event.,2025-02-01 07:22:09,2024-11-08 07:22:09,45-54,Awareness Campaign 351,4
+352,1781,22974.37,Join the conversation and explore what's new.,2024-01-04 06:40:35,2023-11-21 06:40:35,25-34,Awareness Campaign 352,3
+353,416,8415.93,Learn more about our upcoming event.,2025-04-06 02:59:15,2025-01-02 02:59:15,all adults,Product Campaign 353,2
+354,224,20939.74,Discover our latest collection and community updates.,2025-10-31 21:27:45,2025-09-15 21:27:45,18-24,Product Campaign 354,3
+355,1922,4116.41,Discover our latest collection and community updates.,2024-03-12 10:08:41,2024-02-17 10:08:41,interest-based,Community Campaign 355,1
+356,2984,21564.35,Join the conversation and explore what's new.,2025-02-02 21:32:43,2025-01-16 21:32:43,45-54,Member Campaign 356,1
+357,3851,22723.39,"Explore new ideas, products, and stories.",2024-03-09 09:41:08,2024-01-05 09:41:08,all adults,Launch Campaign 357,1
+358,3288,24739.86,Discover our latest collection and community updates.,2023-09-03 12:46:53,2023-06-06 12:46:53,local community,Member Campaign 358,3
+359,279,5036.23,Discover our latest collection and community updates.,2025-05-05 16:07:24,2025-04-17 16:07:24,35-44,Community Campaign 359,4
+360,1539,17510.42,Discover our latest collection and community updates.,2026-02-08 18:11:43,2025-10-16 18:11:43,35-44,Launch Campaign 360,1
+361,901,3674.22,"Explore new ideas, products, and stories.",2023-08-26 13:37:28,2023-08-17 13:37:28,interest-based,Product Campaign 361,2
+362,3564,12660.16,Learn more about our upcoming event.,2025-12-26 01:13:54,2025-09-24 01:13:54,local community,Member Campaign 362,3
+363,4884,9621.57,Learn more about our upcoming event.,2025-03-06 17:39:54,2024-11-30 17:39:54,35-44,Member Campaign 363,4
+364,2408,19043.5,Join the conversation and explore what's new.,2023-05-20 08:43:46,2023-05-02 08:43:46,interest-based,Member Campaign 364,3
+365,773,18812.78,Discover our latest collection and community updates.,2024-01-07 05:57:49,2023-12-02 05:57:49,35-44,Seasonal Campaign 365,4
+366,3025,779.81,"Explore new ideas, products, and stories.",2025-01-30 02:22:42,2024-10-02 02:22:42,25-34,Member Campaign 366,1
+367,790,21151.23,Join the conversation and explore what's new.,2024-09-14 21:00:35,2024-06-12 21:00:35,all adults,Launch Campaign 367,1
+368,1450,21340.93,Learn more about our upcoming event.,2025-08-12 20:12:45,2025-07-24 20:12:45,local community,Launch Campaign 368,4
+369,785,15018.7,Join the conversation and explore what's new.,2024-07-09 11:34:41,2024-04-02 11:34:41,all adults,Product Campaign 369,3
+370,4751,15373.3,Join the conversation and explore what's new.,2025-06-01 11:43:30,2025-03-19 11:43:30,interest-based,Member Campaign 370,2
+371,1852,1718.91,Discover our latest collection and community updates.,2025-03-09 09:50:17,2024-12-20 09:50:17,all adults,Product Campaign 371,4
+372,3841,6556.37,Find helpful resources and member favorites.,2025-09-29 08:20:57,2025-09-12 08:20:57,45-54,Product Campaign 372,2
+373,1036,24250.9,Join the conversation and explore what's new.,2025-10-29 06:18:31,2025-09-13 06:18:31,25-34,Awareness Campaign 373,3
+374,1639,10968.51,Discover our latest collection and community updates.,2025-05-24 20:40:11,2025-03-13 20:40:11,local community,Launch Campaign 374,3
+375,618,4650.13,Discover our latest collection and community updates.,2024-07-14 03:01:51,2024-06-05 03:01:51,45-54,Community Campaign 375,3
+376,678,6683.54,Join the conversation and explore what's new.,2023-04-06 19:59:39,2023-03-05 19:59:39,18-24,Launch Campaign 376,3
+377,1926,9622.49,"Explore new ideas, products, and stories.",2025-01-14 12:21:33,2024-09-17 12:21:33,18-24,Member Campaign 377,4
+378,4687,22505.11,Join the conversation and explore what's new.,2025-08-02 13:14:59,2025-05-08 13:14:59,interest-based,Product Campaign 378,2
+379,211,2016.98,Find helpful resources and member favorites.,2023-11-19 23:46:01,2023-10-15 23:46:01,all adults,Seasonal Campaign 379,1
+380,1940,5891.95,Find helpful resources and member favorites.,2023-08-13 20:32:24,2023-05-09 20:32:24,local community,Awareness Campaign 380,2
+381,3127,10163.76,Learn more about our upcoming event.,2024-07-22 11:45:34,2024-06-13 11:45:34,all adults,Member Campaign 381,1
+382,3421,3869.93,Find helpful resources and member favorites.,2024-04-23 18:02:59,2024-01-19 18:02:59,25-34,Seasonal Campaign 382,2
+383,4444,12346.91,Discover our latest collection and community updates.,2025-12-03 22:06:27,2025-09-17 22:06:27,all adults,Member Campaign 383,3
+384,4546,15332.61,"Explore new ideas, products, and stories.",2024-06-21 02:23:52,2024-04-18 02:23:52,18-24,Product Campaign 384,3
+385,572,14907.43,Find helpful resources and member favorites.,2024-07-04 12:27:21,2024-04-13 12:27:21,25-34,Community Campaign 385,4
+386,2349,3778.2,Join the conversation and explore what's new.,2025-09-25 14:42:38,2025-07-07 14:42:38,all adults,Launch Campaign 386,2
+387,4638,20116.94,Join the conversation and explore what's new.,2023-12-18 10:39:25,2023-10-05 10:39:25,local community,Member Campaign 387,2
+388,319,8610.07,Discover our latest collection and community updates.,2025-03-21 17:47:02,2024-12-31 17:47:02,45-54,Seasonal Campaign 388,2
+389,857,4759.21,Discover our latest collection and community updates.,2025-03-12 01:51:34,2024-12-17 01:51:34,all adults,Product Campaign 389,3
+390,1914,5325.43,Find helpful resources and member favorites.,2024-10-10 17:32:48,2024-09-22 17:32:48,local community,Member Campaign 390,1
+391,178,5533.39,Learn more about our upcoming event.,2023-06-10 14:02:54,2023-03-05 14:02:54,interest-based,Product Campaign 391,4
+392,84,11272.7,"Explore new ideas, products, and stories.",2023-10-23 12:04:49,2023-07-07 12:04:49,interest-based,Community Campaign 392,1
+393,4156,19002.61,"Explore new ideas, products, and stories.",2025-10-25 07:20:34,2025-09-26 07:20:34,interest-based,Community Campaign 393,4
+394,1409,19137.29,Discover our latest collection and community updates.,2024-01-25 14:28:51,2023-10-03 14:28:51,25-34,Member Campaign 394,2
+395,3551,10202.01,Find helpful resources and member favorites.,2024-09-17 03:46:35,2024-08-03 03:46:35,interest-based,Product Campaign 395,3
+396,2720,3896.04,Find helpful resources and member favorites.,2025-05-15 18:03:07,2025-02-08 18:03:07,45-54,Member Campaign 396,2
+397,2413,23958.45,Learn more about our upcoming event.,2025-07-03 08:30:04,2025-05-13 08:30:04,18-24,Awareness Campaign 397,3
+398,3403,17597.98,Learn more about our upcoming event.,2025-06-16 08:52:35,2025-05-27 08:52:35,interest-based,Seasonal Campaign 398,4
+399,4507,9400.5,Join the conversation and explore what's new.,2024-12-12 01:21:14,2024-09-24 01:21:14,25-34,Awareness Campaign 399,4
+400,4527,5812.94,"Explore new ideas, products, and stories.",2024-09-09 02:05:04,2024-06-15 02:05:04,interest-based,Product Campaign 400,1
+401,2615,14287.27,Learn more about our upcoming event.,2025-04-27 16:00:56,2025-03-27 16:00:56,25-34,Awareness Campaign 401,3
+402,4069,20652.64,Join the conversation and explore what's new.,2024-02-02 00:50:20,2023-11-06 00:50:20,35-44,Product Campaign 402,3
+403,4110,18387.14,Join the conversation and explore what's new.,2024-02-22 11:14:01,2024-01-20 11:14:01,35-44,Launch Campaign 403,4
+404,434,24566.33,Learn more about our upcoming event.,2024-02-21 05:57:54,2024-01-04 05:57:54,interest-based,Community Campaign 404,1
+405,1959,24486.91,"Explore new ideas, products, and stories.",2024-10-13 21:42:09,2024-08-29 21:42:09,25-34,Seasonal Campaign 405,1
+406,1578,2020.3,Learn more about our upcoming event.,2023-02-06 19:32:37,2023-01-29 19:32:37,45-54,Product Campaign 406,4
+407,781,3432.58,Find helpful resources and member favorites.,2025-10-27 23:43:53,2025-07-05 23:43:53,35-44,Awareness Campaign 407,1
+408,1782,17389.73,Find helpful resources and member favorites.,2023-08-27 00:27:04,2023-04-30 00:27:04,all adults,Member Campaign 408,2
+409,710,23361.32,Find helpful resources and member favorites.,2024-11-19 10:33:53,2024-08-07 10:33:53,35-44,Product Campaign 409,1
+410,4870,13626.32,Join the conversation and explore what's new.,2025-10-08 05:50:24,2025-07-20 05:50:24,local community,Member Campaign 410,1
+411,2346,12506.03,Find helpful resources and member favorites.,2024-11-26 12:30:19,2024-10-12 12:30:19,all adults,Launch Campaign 411,4
+412,1445,458.19,Find helpful resources and member favorites.,2023-04-22 23:36:42,2023-03-15 23:36:42,45-54,Launch Campaign 412,3
+413,1755,22160.57,"Explore new ideas, products, and stories.",2025-12-12 08:03:27,2025-11-01 08:03:27,18-24,Member Campaign 413,1
+414,1502,22152.83,Join the conversation and explore what's new.,2025-02-17 06:55:27,2024-11-30 06:55:27,all adults,Member Campaign 414,4
+415,1284,20354.4,Discover our latest collection and community updates.,2024-08-25 18:29:32,2024-07-05 18:29:32,18-24,Launch Campaign 415,2
+416,3845,24262.63,Join the conversation and explore what's new.,2025-03-11 13:41:51,2025-02-07 13:41:51,45-54,Awareness Campaign 416,3
+417,3513,14732.07,Join the conversation and explore what's new.,2023-08-10 13:35:27,2023-07-05 13:35:27,45-54,Community Campaign 417,2

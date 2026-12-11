@@ -1,0 +1,5 @@
+platform_id,platform_name,data_source
+1,Facebook,synthetic
+2,Instagram,synthetic
+3,TikTok,synthetic
+4,Twitter/X,synthetic
