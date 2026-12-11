@@ -64,8 +64,8 @@
   .sub{margin-top:36px;font-size:1.8rem}
 
   /* DASHBOARD */
-  .embed{border-radius:18px;overflow:hidden;background:#fff;border:2px dashed var(--coral)}
-  .placeholder{height:600px;display:grid;place-items:center;text-align:center;padding:20px;color:#777}
+  .embed{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 12px 32px rgba(0,0,0,.12)}
+  .embed iframe{width:100%;height:650px;border:0;display:block}
   .asof{margin-top:10px;font-size:.85rem}
 
   /* TABLE */
@@ -166,8 +166,9 @@
   <section id="dashboard" class="page">
     <h2>Interactive Dashboard</h2>
     <div class="embed">
-      <div class="placeholder"><p>The interactive dashboard is pending publication.</p></div>
+      <iframe title="ZagniSphere dashboard" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=dc69a1c2-6447-47b3-8c85-0b18d49dbd05&autoAuth=true&ctid=821b3e1a-0533-4e81-9334-c1f04ef16167&actionBarEnabled=true&reportCopilotInEmbed=true" frameborder="0" allowFullScreen="true"></iframe>
     </div>
+    <p class="asof">Use the page tabs at the bottom of the report and the left-hand slicers to filter by Platform, Gender, Age Band, and Registration Date. (Requires Microsoft 365 / Power BI sign-in.)</p>
   </section>
 
   <!-- RECOMMENDATIONS -->
