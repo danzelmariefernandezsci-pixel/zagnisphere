@@ -200,9 +200,9 @@ Zagni Sphere supports business decision-making through three major analytical ar
 
 ## System Access
 
-- **Website:** [Access Zagni Sphere](INSERT_WEBSITE_URL)
-- **Dashboard:** [View Interactive Dashboards](INSERT_DASHBOARD_URL)
-
+- **Website:** [Access Zagni Sphere](https://zagnisphere.space/)
+- **Dashboard:** [View Interactive Dashboards](https://zagnisphere.space/#dashboard)
+  
 ## Scope and Limitations
 
 - The system utilizes synthetic social media data for academic and demonstration purposes.
@@ -218,10 +218,10 @@ Zagni Sphere supports business decision-making through three major analytical ar
 
 | Member | Role |
 |---|---|
-| Member 1 | Insert Role |
-| Member 2 | Insert Role |
-| Member 3 | Insert Role |
-| Member 4 | Insert Role |
+| Fernandez | Data Engineer & BI |
+| Galdones | UI/UX Designer & BI |
+| Paez | Data Engineer & Schema Designer |
+| Ruamar | BI Developer & UI/UX |
 
 ## Academic Information
 
@@ -237,39 +237,3 @@ Zagni Sphere was developed for academic and educational purposes. The system is 
 All synthetic datasets are used for educational, analytical, and demonstration purposes.
 
 ---
-
-**Zagni Sphere | Decode Social Signal. Amplify Brand Impact.**
-
-A central hub and digital ecosystem built to streamline workflows, organize resources, and power modern web experiences.
-
-## Overview
-
-**Zagnisphere** is designed to provide a clean, responsive, and scalable foundation for managing content and interactive features. Whether used as a personal workspace, portfolio hub, or collaborative web platform, it focuses on speed, simplicity, and maintainability.
-
-## Key Features
-
-- **Clean & Responsive Interface:** Adapts seamlessly across desktop, tablet, and mobile screens.
-- **Modular Architecture:** Easy-to-navigate codebase structured for quick updates and scalability.
-- **Fast Performance:** Lightweight setup with minimal overhead for quick load times.
-- **Developer Friendly:** Clear conventions and straightforward setup for easy local development.
-
-## Tech Stack
-
-- **Frontend:** HTML5
-- **Backend:** MySQL Server, Python, PowerBI 
-- **Version Control:** Git & GitHub
-
-## Getting Started
-
-### Prerequisites
-
-Ensure you have the following installed on your machine:
-- [Git](https://git-scm.com/)
-- A modern web browser (Chrome, Firefox, Edge, or Safari)
-- A code editor such as [VS Code](https://code.visualstudio.com/)
-
-### Installation & Setup
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/danzelmariefernandezsci-pixel/zagnisphere.git](https://github.com/danzelmariefernandezsci-pixel/zagnisphere.git)
