@@ -1,6 +1,3 @@
-# zagnisphere
-# Zagnisphere
-
 # Zagni Sphere
 
 > Decode Social Signal. Amplify Brand Impact.
